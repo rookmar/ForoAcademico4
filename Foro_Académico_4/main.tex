@@ -1,0 +1,133 @@
+\documentclass[12pt,letterpaper]{article}
+
+% Paquetes necesarios
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{times} % Fuente Times New Roman
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{parskip} % Para manejar espaciados
+\usepackage{hyperref}
+
+% Configuración de márgenes
+\geometry{letterpaper, top=2.5cm, bottom=2.5cm, left=3cm, right=3cm}
+
+% Interlineado sencillo
+\renewcommand{\baselinestretch}{1.0}
+
+% No dejar más de un espacio entre subtítulos y párrafos
+\setlength{\parskip}{0.5em}
+
+\begin{document}
+% Portada
+\begin{center}
+    {\LARGE \textbf{{FORO ACADEMICO 4}} \\[3cm]
+
+    {\large M. O. Ramirez Lux} \\[0.5cm]
+    {\large 7690-18-14490} \\[0.5cm]
+    {\large Universidad Mariano Gálvez} \\[0.5cm]
+    {\large Seminario de Tecnologia} \\[0.5cm]
+    {\large mramirezl18@miumg.edu.gt} \\[5cm]
+
+    
+\end{center}
+
+\newpage % Página nueva después de la portada
+
+% 1. Título
+\begin{center}
+    {\LARGE \textbf{FORO ACADEMICO 4}} \\[1em]
+\end{center}
+
+% 2. Resumen
+\section*{Resumen}
+La gestión moderna de servicios y aplicaciones requiere herramientas y metodologías que permitan eficiencia, escalabilidad y seguridad. La orquestación de servicios es clave para integrar procesos, sistemas y recursos de TI desde un punto central, optimizando operaciones y mejorando la agilidad empresarial. Su importancia radica en sustituir métodos manuales por plataformas unificadas capaces de automatizar procesos tanto en entornos locales como en la nube, lo que permite mejorar SLA, acelerar DevOps y reducir costos. Kubernetes surge como la plataforma líder de orquestación de contenedores, facilitando la administración, escalabilidad y portabilidad de aplicaciones mediante un modelo declarativo y automatizado. Unido a ello, la arquitectura de microservicios ofrece flexibilidad al dividir aplicaciones en componentes independientes que se comunican vía API o mensajería, permitiendo actualizaciones rápidas, escalado independiente y uso de diferentes tecnologías. Para garantizar seguridad y control de acceso, OAuth 2.0 se establece como estándar de autorización, permitiendo a aplicaciones interactuar con recursos de usuario mediante tokens sin exponer credenciales, todo esto conjunto con la metodología de 12 factores. 
+
+% 3. Palabras clave
+\section*{Palabras clave}
+Servicio, Orquestación, Kurbenetes, Microservicios, Autorización, Identificación, Aplicaciones.
+
+% 4. Desarrollo del tema
+\section*{Desarrollo del tema}
+ORQUESTACIÓN DE SERVIDORES \\\\
+Que es la orquestación de servicios, la orquestación de servicios se refiere a la gestión unificada de servicios y recursos de TI para optimizar los procesos comerciales y de TI de extremo a extremo, permite a los equipos de TI gestionar flujos de trabajo, supervisar recursos y optimizar el rendimiento desde un punto de control central mediante la unificación de diversas herramientas y tecnologías en una única plataforma. \\\\
+La importancia de la orquestación de servicios hoy en día en una era de datos en tiempo real, mayores expectativas de los consumidores y objetivos empresariales cambiantes, los métodos manuales y los scripts personalizados no pueden proporcionar la flexibilidad y la velocidad que requieren las organizaciones, para ello las plataformas de orquestación de servicios están diseñadas para unificar la gestión de procesos y sistemas dispares, tanto en entornos locales como en la nube. Esto se logra mediante conectores universales y API de servicios web que facilitan la gestión de datos y dependencias en estas herramientas y entornos, sin necesidad de scripts adicionales.\\\\
+También tenemos los beneficios como son Acuerdos de Nivel de Servicio ( SLA) mejorados, DevOps Rápido, Tranquilidad operativa y mayor eficiencia y ahorro de costos, como también la orquestación de la nube para TI hibrida, debido a la extensibilidad radical que ofrecen las plataformas de orquestación de servicios, estas herramientas se han vuelto ideales para los equipos de TI que buscan simplificar la gestión de la nube en entornos de múltiples proveedores
+Un ejemplo de orquestación de servicio puede ser, Imaginemos que un proveedor de servicios financieros ha creado un nuevo portal en línea al que se puede acceder mediante un navegador web o una aplicación para smartphone. Si un cliente, ya sea nuevo o existente, desea obtener una cotización para un préstamo, una hipoteca o una nueva tarjeta de crédito, primero deberá ingresar cierta información.
+Cuando el cliente envía el pedido, la plataforma de orquestación de servicios inicia un proceso ETL que transfiere la nueva información del portal a una herramienta que calcula las cotizaciones. Una vez finalizado el cálculo, se inicia otro proceso para devolver la cotización al portal. \\\\
+KURBENETES\\\\
+Que es un Kubenetes: Kubernetes agrupa los contenedores que conforman una aplicación en unidades lógicas para una fácil administración y descubrimiento, es una plataforma portable y extensible de código abierto para administrar cargas de trabajo y servicios. Kubernetes facilita la automatización y la configuración declarativa, Kubernetes tiene varias características como una plataforma de contenedores, una plataforma de microservicios, una plataforma portable de nube también ofrece un entorno de administración centrado en contenedores, Los flujos de trabajo de las aplicaciones pueden optimizarse para acelerar el tiempo de desarrollo. Una solución de orquestación propia puede ser suficiente al principio, pero suele requerir una automatización robusta cuando necesita escalar, Kubernetes opera a nivel del contenedor y no a nivel del hardware.\\\\
+Por que usar Kubernetes, la manera nueva es desplegar contenedores basados en virtualización a nivel del sistema operativo, en vez del hardware. Estos contenedores están aislados entre ellos y con el servidor anfitrión: tienen sus propios sistemas de archivos, no ven los procesos de los demás y el uso de recursos puede ser limitado. Son más fáciles de construir que una máquina virtual, y porque no están acoplados a la infraestructura y sistema de archivos del anfitrión, pueden llevarse entre nubes y distribuciones de sistema operativo.\\\\
+MICROSERVICIOS\\\\
+Que son los microservicios Los microservicios, o arquitectura de microservicios, son un enfoque arquitectónico nativo de la nube en el que una sola aplicación se conforma de muchos componentes o servicios más pequeños poco acoplados y que se pueden desplegar de forma independiente, los microservicios tienen su propia tecnología, que incluye la base de datos y el modelo de gestión de datos, también  se comunican entre sí a través de una combinación de API de transferencia de estado representacional (REST), transmisión de eventos y agentes de mensajes, se organizan por capacidad empresarial, y la línea que separa los servicios suele denominarse contexto delimitado.\\\\
+Beneficios de usar microservicios:\\
+El código se puede actualizar más fácilmente: se pueden agregar nuevas características o funcionalidades sin tocar toda la aplicación,
+Los equipos pueden usar diferentes pilas y diferentes lenguajes de programación para diferentes componentes,
+Los componentes se pueden escalar de forma independiente entre sí, lo que reduce el desperdicio y el coste asociados con tener que escalar aplicaciones completas porque una sola característica podría enfrentar demasiada carga,\\\\
+Herramientas y tecnologías habilitadoras clave\\
+Aunque casi cualquier herramienta o lenguaje moderno puede utilizarse en una arquitectura de microservicios, hay varias herramientas básicas que se han convertido en esenciales y casi definitorias de los microservicios:
+Contenedores, Docker y Kubernetes,
+API Gateways,
+Mensajería y transmisión de eventos,
+Las arquitecturas sin servidor,\\\\
+OAUTH2.0\\\\
+Que es OAuth 2.0, para definir lo que es primero veremos que significa Open Authorization (autorización abierta), es un estándar diseñado para permitir que un sitio web o una aplicación accedan a recursos alojados por otras aplicaciones web en nombre de un usuario, OAuth 2.0 proporciona acceso consentido y restringe las acciones que la aplicación del cliente puede realizar en los recursos en nombre del usuario, sin compartir nunca las credenciales del usuario, también demos de tener claro que OAuth 2.0 es un protocolo de autorización y NO un protocolo de autenticación. Como tal, está diseñado principalmente como un medio para conceder acceso a un conjunto de recursos, por ejemplo, API remotas o datos de usuario.\\\\
+Como funciona OAuth 2.0\\\\
+OAuth 2.0 utiliza tokens de acceso. Un Token de acceso es un dato que representa la autorización para acceder a los recursos en nombre del usuario final. OAuth 2.0 no define un formato específico para los tokens de acceso. Sin embargo, en algunos contextos, se suele utilizar el formato JSON Web Token (JWT). Esto permite a los emisores de tokens incluir datos en el propio token. Además, por razones de seguridad, los tokens de acceso pueden tener una fecha de caducidad, también tenemos los roles que son la forma parte de la especificación central del marco de autorización OAuth2.0. Estos definen los componentes esenciales de un sistema de OAuth 2.0 que podemos a continuación:
+Propietario del recurso,
+Cliente,
+Servidor de autorización,
+Servidor de recursos.\\\\
+Con OAuth 2.0, las solicitudes de acceso son iniciadas por el cliente, por ejemplo, una aplicación móvil, un sitio web, una aplicación de televisión inteligente, una aplicación de escritorio, etc. La solicitud, el intercambio y la respuesta de los tokens siguen el siguiente flujo general:\\\\
+El cliente solicita autorización (solicitud de autorización) al servidor de autorización, proporcionando el id y el client secret como identificación; también proporciona los ámbitos y un URI de extremo (URI de redireccionamiento) al que enviar el token de acceso o el código de autorización.\\
+El servidor de autorización autentica al cliente y verifica que los ámbitos solicitados están permitidos.
+El propietario del recurso interactúa con el servidor de autorización para conceder el acceso.\\
+El servidor de autorización redirige de vuelta al cliente con un código de autorización o un token de acceso, según el tipo de concesión, como se explicará en la siguiente sección. También puede devolverse un token de actualización.\\
+Con el token de acceso, el cliente solicita acceso al recurso desde el servidor de recursos.\\
+Las concesiones son el conjunto de pasos que un cliente tiene que realizar para obtener la autorización de acceso a los recursos. El marco de autorización proporciona varios tipos de concesión para hacer frente a diferentes escenarios:
+Concesión del Código de autorización, Concesión Implícita, Concesión del código de autorización con clave de prueba para el intercambio de códigos (PKCE), Tipo de concesión de credenciales del propietario del recurso, Tipo de concesión de credenciales de clientes, Flujo de autorización de dispositivos, Concesión del token de actualización.\\\\
+
+En el nivel más básico, antes de poder utilizar OAuth 2.0, el cliente debe adquirir sus propias credenciales, un id de cliente y un client secret, del servidor de autorización para identificarse y autenticarse al solicitar un token de acceso.\\\\
+IMPLEMENTACIÓN DE SERVICIOS EN LA NUBE (12-FACTOR APPLICATION).\\
+Que es esta metodología:\\
+La metodología de aplicaciones de 12 factores es un conjunto fundamental de principios para crear aplicaciones de software escalables, mantenibles y eficientes, especialmente en el contexto de la computación en la nube, esta fueron diseñados para abordar problemas comunes como la gestión de dependencias, el manejo de la configuración y la orquestación de servicios, con el objetivo de agilizar los procesos de desarrollo e implementación y mejorar la resiliencia y la eficiencia generales de las aplicaciones.\\\\
+Los 12 factores normalmente se enumeran en un orden que sigue lógicamente el ciclo de vida de una aplicación de software, desde la creación de la base de código hasta la implementación y la gestión del tiempo de ejecución. Esta secuencia está diseñada para guiar a los desarrolladores a través del proceso de creación e implementación de aplicaciones, particularmente en entornos de nube, y cada factor se basa en los conceptos establecidos por los anteriores.\\\\
+Base de código: Una base de código rastreada en el control de versiones, con muchas implementaciones. Este factor enfatiza el uso de un único repositorio de código para cada aplicación, incluso si tiene múltiples entornos de implementación. Esto mejora la coherencia y simplifica las actualizaciones y el mantenimiento.\\\\
+Dependencias: Declarar y aislar explícitamente dependencias. La aplicación debe definir explícitamente todas sus dependencias, garantizando que no haya una dependencia implícita de paquetes de todo el sistema. Hacer esto garantiza que la aplicación se ejecute de manera confiable y consistente en diferentes entornos.\\\\
+Config: Asociar la configuración al entorno. Esto significa separar la configuración (que varía según las implementaciones) del código (que no). En el momento en que se desarrolló 12 Factores, esto significaba principalmente utilizar variables ambientales, pero hoy en día hay muchas más opciones que eso. Esto mejora la seguridad y la adaptabilidad en diferentes entornos de implementación.\\\\
+Servicios de respaldo: Trate los servicios de respaldo como recursos adjuntos. Cualquier servicio que la aplicación consuma a través de la red debe tratarse como un recurso externo, ya sea administrado internamente o por terceros. Esto permite flexibilidad y facilidad para intercambiar y escalar servicios externos sin cambios de código.\\\\
+Construir, liberar, ejecutar: Separe estrictamente las etapas de compilación y ejecución. La aplicación debe tener distintas etapas para crear el código, prepararlo para su lanzamiento y ejecutarlo en el entorno de producción. Esto conduce a implementaciones más confiables y controladas.\\\\
+Procesos: Ejecute la aplicación como uno o más procesos sin estado. La aplicación debe ejecutarse como procesos sin estado para maximizar la escalabilidad y la robustez. Esto facilita la escalabilidad y mejora la resiliencia de la aplicación.\\\\
+Vinculación de puertos: Servicios de exportación mediante vinculación de puertos. La aplicación debe ser autónoma y no depender de un servidor web separado; debe exponer HTTP como un servicio vinculándose a un puerto. Es posible que las arquitecturas modernas sin servidor no realicen enlaces explícitos a puertos específicos a medida que los proveedores de la nube lo gestionan, pero los principios impulsores siguen siendo muy relevantes. Esto permite que las aplicaciones sean autónomas y fácilmente implementables en diferentes entornos.\\\\
+Concurrencia: Escalar a través del modelo de proceso. Utilice el modelo de proceso para escalar la aplicación horizontalmente agregando más instancias de proceso. Esto mejora la capacidad de la aplicación para manejar una mayor carga de manera eficiente y confiable.\\\\
+Disposability: Maximice la robustez con un inicio rápido y un apagado elegante. La aplicación debe iniciarse rápidamente y apagarse sin problemas, lo que permite sistemas más robustos y resistentes. Esto maximiza la robustez y agilidad de la aplicación, lo que permite un escalamiento y una recuperación rápidos.\\\\
+Paridad entre desarrollo y producción: Mantener el desarrollo, la puesta en escena y la producción lo más similares posible. Reducir las brechas entre los entornos de desarrollo y producción minimiza los problemas relacionados con la implementación. Esto minimiza los problemas de implementación y agiliza el desarrollo.\\\\
+Registros: Trate los registros como flujos de eventos. La aplicación no debería preocuparse por el enrutamiento o almacenamiento de su flujo de salida (registros); solo debería generarlos, dejando la administración al entorno de ejecución. Esto simplifica la gestión de registros y admite el monitoreo y análisis en tiempo real.\\\\
+Procesos de administración: Ejecute tareas de administración/gestión como procesos únicos. Las tareas administrativas, como las migraciones de bases de datos, deben ejecutarse como tareas separadas, no agrupadas dentro de la propia aplicación. Esto mantiene la integridad del entorno de aplicación habitual y mejora la flexibilidad operativa. 
+
+
+
+
+% 5. Observaciones y comentarios
+\section*{Observaciones y comentarios}
+Como podemos ver todas estas herramientas y métodos están relacionados entre sí ya que cada una de ellas se pueden apoyar entre si y tiene un fin en común que es proveer de servicios a varios usuarios de una forma eficiente, rápida y segura ya que como podemos ver en los microservicios son un conjunto de servicios que los mismo podemos contener en un contenedor para hacer mas eficiente el servicio brindado. 
+
+% 6. Conclusiones
+\section*{Conclusiones}
+Como conclusiones podemos dejar que estas herramientas y métodos son de mucho ayuda a la hora de implementar algún servicio ya sea local o bien un servicio en la nube a la hora de desarrollar una aplicación debemos de tomarlas en cuentas, así como elegir la mejor opción que nos convenga.\\\\
+Otra conclusión que podemos tener es que la seguridad es muy importante y con unas de estas herramientas las podemos reforzar como lo es una autorización para ingresar a nuestro sito de forma segura, así como seguir los 12 factores para crear una aplicación ya se un aplicación web, una móvil o bien una de escritorio. 
+% 7. Bibliografía
+\section*{Bibliografía}
+\begin{itemize}
+   
+    \item Kubernetes Disponible en: \url{https://kubernetes.io/es/docs/concepts/overview/what-is-kubernetes/}.
+    \item IMB Microservicos Disponible en: \url{https://www.ibm.com/mx-es/think/topics/microservices#:~:text=Los%20microservicios%2C%20o%20arquitectura%20de,pueden%20desplegar%20de%20forma%20independiente.}.
+    \item auth0.  Disponible en: \url{https://auth0.com/es/intro-to-iam/what-is-oauth-2}.
+    \item medium 12 Facotores Disponible en : \url{https://medium.com/@csw11235/understanding-the-12-factor-app-methodology-why-we-build-cloud-applications-the-way-we-do-7aed4a98fbd8}
+    \item Repositoiro GitHub \url{}
+    
+    
+\end{itemize}
+
+\end{document}
+
